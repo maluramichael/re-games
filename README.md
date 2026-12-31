@@ -91,6 +91,19 @@ A number is the release that brought the feature. "next" is built and comes with
 | Force feedback | no | no | no | no | no | 0.6 | no | no | no | no | no | no | no |
 | Mods | no | no | no | no | 0.10 | no | no | 0.15 | 0.8 | no | no | 0.4 | 0.1 |
 
-## Change something
+## Keep it up to date
 
-Edit `status.json`, then run `uv run --no-project python -I render.py`. It draws `status.png` and writes this page.
+Update this page when a big feature is finished, newly planned or dropped, and with every release of a game. Fixes and small things do not belong here.
+
+1. Change the cells of the game in `status.json`. At a release also set `release` of the game, turn its `source` cells that are in it into `released` with `since`, and set `updated`.
+2. Run `uv run --no-project python -I render.py`. It draws `status.png` and writes this page, so do not edit those two by hand.
+3. Look at the picture, then commit and push.
+
+| State | Meaning |
+|---|---|
+| `released` | in a release, `since` names the first version if known |
+| `source` | built, comes with the next release |
+| `partly` | works in part |
+| `planned` | on the list, there is a card for it |
+| `open` | not there, no plan yet |
+| `none` | does not apply |

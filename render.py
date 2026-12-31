@@ -82,7 +82,13 @@ def readme(data):
     for grp in data["groups"]:
         out += ["", f"### {grp['name']}", "", "| | " + " | ".join(g["name"] for g in games) + " |", "|---|" + "---|" * len(games)]
         out += [f"| {f['name']} | " + " | ".join(words(f["cells"][g["id"]]) for g in games) + " |" for f in grp["features"]]
-    out += ["", "## Change something", "", "Edit `status.json`, then run `uv run --no-project python -I render.py`. It draws `status.png` and writes this page."]
+    out += ["", "## Keep it up to date", "",
+            "Update this page when a big feature is finished, newly planned or dropped, and with every release of a game. Fixes and small things do not belong here.", "",
+            "1. Change the cells of the game in `status.json`. At a release also set `release` of the game, turn its `source` cells that are in it into `released` with `since`, and set `updated`.",
+            "2. Run `uv run --no-project python -I render.py`. It draws `status.png` and writes this page, so do not edit those two by hand.",
+            "3. Look at the picture, then commit and push.", "",
+            "| State | Meaning |", "|---|---|", "| `released` | in a release, `since` names the first version if known |", "| `source` | built, comes with the next release |",
+            "| `partly` | works in part |", "| `planned` | on the list, there is a card for it |", "| `open` | not there, no plan yet |", "| `none` | does not apply |"]
     return "\n".join(out) + "\n"
 
 
