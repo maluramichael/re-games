@@ -5,7 +5,7 @@
    "id": "evermore",
    "name": "Secret of Evermore",
    "year": 1995,
-   "release": "0.10.0"
+   "release": "0.11.0"
   },
   {
    "id": "freelancer",
@@ -41,7 +41,7 @@
    "id": "roborumble",
    "name": "Robo Rumble",
    "year": 1998,
-   "release": ""
+   "release": "0.1.0"
   },
   {
    "id": "sacredgold",
@@ -103,6 +103,24 @@
      }
     },
     {
+     "name": "Features proven by tests",
+     "cells": {
+      "evermore": {"text": "49 of 79"},
+      "freelancer": {"text": "103 of 105"},
+      "funkflitzer": {"text": "40 of 45"},
+      "futurecop": {"text": "56 of 57"},
+      "gruntz": {"text": "160 of 160"},
+      "nfsu": {"text": "143 of 151"},
+      "roborumble": {"text": "171 of 185"},
+      "sacredgold": {"text": "104 of 104"},
+      "silver": {"text": "103 of 103"},
+      "slavezero": {"text": "98 of 106"},
+      "startopia": {"text": "148 of 165"},
+      "stta": {"text": "174 of 195"},
+      "anvil": {"state": "none"}
+     }
+    },
+    {
      "name": "Autopilot plays it",
      "cells": {
       "evermore": {"state": "released", "since": "0.3"},
@@ -111,7 +129,7 @@
       "futurecop": {"state": "released"},
       "gruntz": {"state": "released"},
       "nfsu": {"state": "released"},
-      "roborumble": {"state": "source"},
+      "roborumble": {"state": "released", "since": "0.1"},
       "sacredgold": {"state": "released"},
       "silver": {"state": "released"},
       "slavezero": {"state": "released"},
@@ -188,7 +206,7 @@
       "futurecop": {"state": "released", "since": "0.1"},
       "gruntz": {"state": "released"},
       "nfsu": {"state": "released", "since": "0.1"},
-      "roborumble": {"state": "source"},
+      "roborumble": {"state": "released", "since": "0.1"},
       "sacredgold": {"state": "released"},
       "silver": {"state": "released"},
       "slavezero": {"state": "released", "since": "0.1"},
@@ -224,7 +242,7 @@
       "futurecop": {"state": "released", "since": "0.5"},
       "gruntz": {"state": "released", "since": "0.10"},
       "nfsu": {"state": "released", "since": "0.6"},
-      "roborumble": {"state": "source"},
+      "roborumble": {"state": "released", "since": "0.1"},
       "sacredgold": {"state": "source"},
       "silver": {"state": "released", "since": "0.16"},
       "slavezero": {"state": "source"},
@@ -242,7 +260,7 @@
       "futurecop": {"state": "source"},
       "gruntz": {"state": "released", "since": "0.10"},
       "nfsu": {"state": "released", "since": "0.6"},
-      "roborumble": {"state": "source"},
+      "roborumble": {"state": "released", "since": "0.1"},
       "sacredgold": {"state": "open"},
       "silver": {"state": "released", "since": "0.17"},
       "slavezero": {"state": "open"},
@@ -260,7 +278,7 @@
       "futurecop": {"state": "released", "since": "0.2"},
       "gruntz": {"state": "released", "since": "0.7"},
       "nfsu": {"state": "released", "since": "0.5"},
-      "roborumble": {"state": "source"},
+      "roborumble": {"state": "released", "since": "0.1"},
       "sacredgold": {"state": "released", "since": "0.19"},
       "silver": {"state": "released", "since": "0.8"},
       "slavezero": {"state": "released", "since": "0.2"},
@@ -319,7 +337,7 @@
       "futurecop": {"state": "released", "since": "0.1"},
       "gruntz": {"state": "open"},
       "nfsu": {"state": "released", "since": "0.1"},
-      "roborumble": {"state": "source"},
+      "roborumble": {"state": "released", "since": "0.1"},
       "sacredgold": {"state": "released", "since": "0.15"},
       "silver": {"state": "released", "since": "0.12"},
       "slavezero": {"state": "released", "since": "0.1"},
@@ -337,7 +355,7 @@
       "futurecop": {"state": "released", "since": "0.2"},
       "gruntz": {"state": "none"},
       "nfsu": {"state": "released", "since": "0.6"},
-      "roborumble": {"state": "source"},
+      "roborumble": {"state": "released", "since": "0.1"},
       "sacredgold": {"state": "source"},
       "silver": {"state": "none"},
       "slavezero": {"state": "planned"},
@@ -373,7 +391,7 @@
       "futurecop": {"state": "open"},
       "gruntz": {"state": "released"},
       "nfsu": {"state": "released"},
-      "roborumble": {"state": "source"},
+      "roborumble": {"state": "released", "since": "0.1"},
       "sacredgold": {"state": "released"},
       "silver": {"state": "released", "since": "0.10"},
       "slavezero": {"state": "released", "since": "0.2"},
@@ -391,7 +409,7 @@
       "futurecop": {"state": "open"},
       "gruntz": {"state": "none"},
       "nfsu": {"state": "released", "since": "0.1"},
-      "roborumble": {"state": "source"},
+      "roborumble": {"state": "released", "since": "0.1"},
       "sacredgold": {"state": "released", "since": "0.15"},
       "silver": {"state": "none"},
       "slavezero": {"state": "released", "since": "0.1"},
@@ -475,6 +493,47 @@
    ]
   },
   {
+   "name": "Films and sound",
+   "features": [
+    {
+     "name": "Films of the original",
+     "cells": {
+      "evermore": {"state": "none"},
+      "freelancer": {"state": "released", "since": "0.1"},
+      "funkflitzer": {"state": "released", "since": "0.1"},
+      "futurecop": {"state": "released", "since": "0.1"},
+      "gruntz": {"state": "released", "since": "0.2"},
+      "nfsu": {"state": "released", "since": "0.1"},
+      "roborumble": {"state": "released", "since": "0.1"},
+      "sacredgold": {"state": "released"},
+      "silver": {"state": "released", "since": "0.4"},
+      "slavezero": {"state": "none"},
+      "startopia": {"state": "released", "since": "0.1"},
+      "stta": {"state": "open"},
+      "anvil": {"state": "none"}
+     }
+    },
+    {
+     "name": "Positional sound",
+     "cells": {
+      "evermore": {"state": "none"},
+      "freelancer": {"state": "partly"},
+      "funkflitzer": {"state": "partly"},
+      "futurecop": {"state": "open"},
+      "gruntz": {"state": "released", "since": "0.1"},
+      "nfsu": {"state": "released"},
+      "roborumble": {"state": "released", "since": "0.1"},
+      "sacredgold": {"state": "partly"},
+      "silver": {"state": "open"},
+      "slavezero": {"state": "released"},
+      "startopia": {"state": "partly"},
+      "stta": {"state": "released"},
+      "anvil": {"state": "none"}
+     }
+    }
+   ]
+  },
+  {
    "name": "Speed",
    "features": [
     {
@@ -522,7 +581,7 @@
       "futurecop": {"state": "released", "since": "0.5"},
       "gruntz": {"state": "released", "since": "0.10"},
       "nfsu": {"state": "released", "since": "0.7"},
-      "roborumble": {"state": "source"},
+      "roborumble": {"state": "released", "since": "0.1"},
       "sacredgold": {"state": "source"},
       "silver": {"state": "released", "since": "0.16"},
       "slavezero": {"state": "source"},
@@ -545,7 +604,7 @@
       "futurecop": {"state": "released"},
       "gruntz": {"state": "released"},
       "nfsu": {"state": "released"},
-      "roborumble": {"state": "source"},
+      "roborumble": {"state": "released", "since": "0.1"},
       "sacredgold": {"state": "released"},
       "silver": {"state": "released"},
       "slavezero": {"state": "released"},
@@ -563,7 +622,7 @@
       "futurecop": {"state": "released", "since": "0.4"},
       "gruntz": {"state": "released", "since": "0.6"},
       "nfsu": {"state": "released", "since": "0.4"},
-      "roborumble": {"state": "source"},
+      "roborumble": {"state": "released", "since": "0.1"},
       "sacredgold": {"state": "released", "since": "0.19"},
       "silver": {"state": "released", "since": "0.8"},
       "slavezero": {"state": "released", "since": "0.3.1"},

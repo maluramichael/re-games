@@ -2,7 +2,7 @@
 
 uv run --no-project python -I render.py
 """
-import glob, json, os, shutil, subprocess
+import glob, json, os, shutil, struct, subprocess, zlib
 from html import escape
 from pathlib import Path
 
@@ -84,7 +84,7 @@ def readme(data):
         out += [f"| {f['name']} | " + " | ".join(words(f["cells"][g["id"]]) for g in games) + " |" for f in grp["features"]]
     out += ["", "## Keep it up to date", "",
             "Update this page when a big feature is finished, newly planned or dropped, and with every release of a game. Fixes and small things do not belong here.", "",
-            "1. Change the cells of the game in `status.json`. At a release also set `release` of the game, turn its `source` cells that are in it into `released` with `since`, and set `updated`.",
+            "1. Change the cells of the game in `status.json`. At a release also set `release` of the game, turn its `source` cells that are in it into `released` with `since`, and set `updated`. \"Features proven by tests\" is the number in the README of the game.",
             "2. Run `uv run --no-project python -I render.py`. It draws `status.png` and writes this page, so do not edit those two by hand.",
             "3. Look at the picture, then commit and push.", "",
             "| State | Meaning |", "|---|---|", "| `released` | in a release, `since` names the first version if known |", "| `source` | built, comes with the next release |",
@@ -94,8 +94,27 @@ def readme(data):
 
 def browser():
     found = sorted(glob.glob(os.path.expanduser("~/Library/Caches/ms-playwright/chromium_headless_shell-*/*/*headless*shell")))
-    names = [os.environ.get("CHROME"), *found[-1:], shutil.which("chromium"), shutil.which("google-chrome"), "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"]
+    names = [os.environ.get("CHROME"), *found[-1:], shutil.which("chromium"), shutil.which("google-chrome"), "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+             r"C:\Program Files\Google\Chrome\Application\chrome.exe"]
     return next(n for n in names if n and os.path.exists(n))
+
+
+def crop(path, height):
+    """Cuts a PNG (8 bit RGB or RGBA, not interlaced) off below height rows."""
+    raw, pos, idat = path.read_bytes(), 8, b""
+    while pos < len(raw):
+        size, kind = struct.unpack(">I4s", raw[pos:pos + 8])
+        body = raw[pos + 8:pos + 8 + size]
+        if kind == b"IHDR":
+            head = body
+        elif kind == b"IDAT":
+            idat += body
+        pos += size + 12
+    width, _, depth, color, _, _, interlace = struct.unpack(">IIBBBBB", head)
+    assert depth == 8 and color in (2, 6) and not interlace
+    rows = zlib.decompress(idat)[:height * (1 + width * (3 if color == 2 else 4))]
+    chunk = lambda kind, body: struct.pack(">I", len(body)) + kind + body + struct.pack(">I", zlib.crc32(kind + body))
+    path.write_bytes(raw[:8] + chunk(b"IHDR", struct.pack(">II", width, height) + head[8:]) + chunk(b"IDAT", zlib.compress(rows, 9)) + chunk(b"IEND", b""))
 
 
 def main():
@@ -104,11 +123,14 @@ def main():
     html.write_text(page(data), "utf-8")
     rows = sum(len(g["features"]) for g in data["groups"])
     height = 366 + rows * 44 + len(data["groups"]) * 42
+    spare = 200 if os.name == "nt" else 0  # Chrome on Windows takes the window frame off the height of the page
     try:
-        subprocess.run([browser(), "--headless", "--hide-scrollbars", "--allow-file-access-from-files", "--force-device-scale-factor=2", f"--window-size=1720,{height}",
+        subprocess.run([browser(), "--headless", "--hide-scrollbars", "--allow-file-access-from-files", "--force-device-scale-factor=2", f"--window-size=1720,{height + spare}",
                         f"--screenshot={HERE / 'status.png'}", html.as_uri()], check=True, timeout=50, stderr=subprocess.DEVNULL)
     finally:
         html.unlink()
+    if spare:
+        crop(HERE / "status.png", 2 * height)
     (HERE / "README.md").write_text(readme(data), "utf-8")
 
 
