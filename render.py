@@ -77,7 +77,7 @@ def readme(data):
             out.append(f'<td align="center" width="33%"><a href="{url}"><img src="art/{g["id"]}.jpg" alt="{escape(g["name"])}" width="100%"></a><br>'
                        f'<b><a href="{url}">{escape(g["name"])}</a></b> ({g["year"]})<br>{release}</td>')
         out.append("</tr>")
-    out += ["</table>", "", "The code they share: [anvil](https://github.com/maluramichael/anvil)."]
+    out += ["</table>", "", "The code they share: [anvil](https://github.com/maluramichael/anvil). More about every game: [games.devnetik.de](https://games.devnetik.de)."]
     out += ["", "## The same as text", "", "A number is the release that brought the feature. \"next\" is built and comes with the next release."]
     for grp in data["groups"]:
         out += ["", f"### {grp['name']}", "", "| | " + " | ".join(g["name"] for g in games) + " |", "|---|" + "---|" * len(games)]
