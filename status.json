@@ -1,0 +1,632 @@
+{
+ "updated": "2026-12-31",
+ "games": [
+  {
+   "id": "evermore",
+   "name": "Secret of Evermore",
+   "year": 1995,
+   "release": "0.10.0"
+  },
+  {
+   "id": "freelancer",
+   "name": "Freelancer",
+   "year": 2003,
+   "release": "0.9.0"
+  },
+  {
+   "id": "funkflitzer",
+   "name": "Funk-Flitzer",
+   "year": 1999,
+   "release": "0.3.0"
+  },
+  {
+   "id": "futurecop",
+   "name": "Future Cop",
+   "year": 1998,
+   "release": "0.5.0"
+  },
+  {
+   "id": "gruntz",
+   "name": "Gruntz",
+   "year": 1999,
+   "release": "0.12.0"
+  },
+  {
+   "id": "nfsu",
+   "name": "NFS Underground",
+   "year": 2003,
+   "release": "0.8.0"
+  },
+  {
+   "id": "roborumble",
+   "name": "Robo Rumble",
+   "year": 1998,
+   "release": ""
+  },
+  {
+   "id": "sacredgold",
+   "name": "Sacred Gold",
+   "year": 2004,
+   "release": "0.19.0"
+  },
+  {
+   "id": "silver",
+   "name": "Silver",
+   "year": 1999,
+   "release": "0.18.0"
+  },
+  {
+   "id": "slavezero",
+   "name": "Slave Zero",
+   "year": 1999,
+   "release": "0.3.2"
+  },
+  {
+   "id": "startopia",
+   "name": "StarTopia",
+   "year": 2001,
+   "release": "0.3.0"
+  },
+  {
+   "id": "stta",
+   "name": "Starship Troopers",
+   "year": 2000,
+   "release": "0.4.1"
+  },
+  {
+   "id": "anvil",
+   "name": "anvil",
+   "year": "shared code",
+   "release": "0.55.1"
+  }
+ ],
+ "groups": [
+  {
+   "name": "Play",
+   "features": [
+    {
+     "name": "How far can you play?",
+     "cells": {
+      "evermore": {"text": "First chapter"},
+      "freelancer": {"text": "Whole story"},
+      "funkflitzer": {"text": "Circuit mode"},
+      "futurecop": {"text": "8 missions"},
+      "gruntz": {"text": "36 levels"},
+      "nfsu": {"text": "Career"},
+      "roborumble": {"text": "23 missions"},
+      "sacredgold": {"text": "Main quest"},
+      "silver": {"text": "Whole game"},
+      "slavezero": {"text": "Nearly all"},
+      "startopia": {"text": "10 missions"},
+      "stta": {"text": "8 of 25 proven"},
+      "anvil": {"state": "none"}
+     }
+    },
+    {
+     "name": "Autopilot plays it",
+     "cells": {
+      "evermore": {"state": "released", "since": "0.3"},
+      "freelancer": {"state": "released"},
+      "funkflitzer": {"state": "released"},
+      "futurecop": {"state": "released"},
+      "gruntz": {"state": "released"},
+      "nfsu": {"state": "released"},
+      "roborumble": {"state": "source"},
+      "sacredgold": {"state": "released"},
+      "silver": {"state": "released"},
+      "slavezero": {"state": "released"},
+      "startopia": {"state": "released"},
+      "stta": {"state": "partly"},
+      "anvil": {"state": "none"}
+     }
+    },
+    {
+     "name": "Two players, one PC",
+     "cells": {
+      "evermore": {"state": "none"},
+      "freelancer": {"state": "open"},
+      "funkflitzer": {"state": "released", "since": "0.1"},
+      "futurecop": {"state": "planned"},
+      "gruntz": {"state": "open"},
+      "nfsu": {"state": "released", "since": "0.6"},
+      "roborumble": {"state": "open"},
+      "sacredgold": {"state": "open"},
+      "silver": {"state": "open"},
+      "slavezero": {"state": "open"},
+      "startopia": {"state": "open"},
+      "stta": {"state": "open"},
+      "anvil": {"state": "none"}
+     }
+    },
+    {
+     "name": "Network game",
+     "cells": {
+      "evermore": {"state": "none"},
+      "freelancer": {"state": "planned"},
+      "funkflitzer": {"state": "open"},
+      "futurecop": {"state": "planned"},
+      "gruntz": {"state": "released", "since": "0.3"},
+      "nfsu": {"state": "released", "since": "0.6"},
+      "roborumble": {"state": "planned"},
+      "sacredgold": {"state": "released"},
+      "silver": {"state": "released", "since": "0.16"},
+      "slavezero": {"state": "open"},
+      "startopia": {"state": "planned"},
+      "stta": {"state": "open"},
+      "anvil": {"state": "none"}
+     }
+    },
+    {
+     "name": "Internet game list",
+     "cells": {
+      "evermore": {"state": "none"},
+      "freelancer": {"state": "planned"},
+      "funkflitzer": {"state": "open"},
+      "futurecop": {"state": "open"},
+      "gruntz": {"state": "released", "since": "0.10"},
+      "nfsu": {"state": "released", "since": "0.6"},
+      "roborumble": {"state": "open"},
+      "sacredgold": {"state": "released", "since": "0.19"},
+      "silver": {"state": "open"},
+      "slavezero": {"state": "open"},
+      "startopia": {"state": "open"},
+      "stta": {"state": "open"},
+      "anvil": {"state": "released", "since": "0.1"}
+     }
+    }
+   ]
+  },
+  {
+   "name": "Runs on",
+   "features": [
+    {
+     "name": "Windows XP and later",
+     "cells": {
+      "evermore": {"state": "released", "since": "0.7"},
+      "freelancer": {"state": "released", "since": "0.1"},
+      "funkflitzer": {"state": "released", "since": "0.1"},
+      "futurecop": {"state": "released", "since": "0.1"},
+      "gruntz": {"state": "released"},
+      "nfsu": {"state": "released", "since": "0.1"},
+      "roborumble": {"state": "source"},
+      "sacredgold": {"state": "released"},
+      "silver": {"state": "released"},
+      "slavezero": {"state": "released", "since": "0.1"},
+      "startopia": {"state": "released", "since": "0.1"},
+      "stta": {"state": "released", "since": "0.3"},
+      "anvil": {"state": "released"}
+     }
+    },
+    {
+     "name": "Seen on a real XP PC",
+     "cells": {
+      "evermore": {"state": "open"},
+      "freelancer": {"state": "released"},
+      "funkflitzer": {"state": "open"},
+      "futurecop": {"state": "open"},
+      "gruntz": {"state": "released"},
+      "nfsu": {"state": "partly"},
+      "roborumble": {"state": "open"},
+      "sacredgold": {"state": "open"},
+      "silver": {"state": "open"},
+      "slavezero": {"state": "open"},
+      "startopia": {"state": "open"},
+      "stta": {"state": "open"},
+      "anvil": {"state": "none"}
+     }
+    },
+    {
+     "name": "Linux, from source",
+     "cells": {
+      "evermore": {"state": "released", "since": "0.9"},
+      "freelancer": {"state": "released", "since": "0.7"},
+      "funkflitzer": {"state": "released", "since": "0.1"},
+      "futurecop": {"state": "released", "since": "0.5"},
+      "gruntz": {"state": "released", "since": "0.10"},
+      "nfsu": {"state": "released", "since": "0.6"},
+      "roborumble": {"state": "source"},
+      "sacredgold": {"state": "source"},
+      "silver": {"state": "released", "since": "0.16"},
+      "slavezero": {"state": "source"},
+      "startopia": {"state": "source"},
+      "stta": {"state": "released", "since": "0.4"},
+      "anvil": {"state": "released"}
+     }
+    },
+    {
+     "name": "Linux and Steam Deck download",
+     "cells": {
+      "evermore": {"state": "released", "since": "0.10"},
+      "freelancer": {"state": "released", "since": "0.8"},
+      "funkflitzer": {"state": "released", "since": "0.1"},
+      "futurecop": {"state": "source"},
+      "gruntz": {"state": "released", "since": "0.10"},
+      "nfsu": {"state": "released", "since": "0.6"},
+      "roborumble": {"state": "source"},
+      "sacredgold": {"state": "open"},
+      "silver": {"state": "released", "since": "0.17"},
+      "slavezero": {"state": "open"},
+      "startopia": {"state": "open"},
+      "stta": {"state": "source"},
+      "anvil": {"state": "none"}
+     }
+    },
+    {
+     "name": "macOS, from source",
+     "cells": {
+      "evermore": {"state": "released", "since": "0.8"},
+      "freelancer": {"state": "released", "since": "0.6"},
+      "funkflitzer": {"state": "released", "since": "0.1"},
+      "futurecop": {"state": "released", "since": "0.2"},
+      "gruntz": {"state": "released", "since": "0.7"},
+      "nfsu": {"state": "released", "since": "0.5"},
+      "roborumble": {"state": "source"},
+      "sacredgold": {"state": "released", "since": "0.19"},
+      "silver": {"state": "released", "since": "0.8"},
+      "slavezero": {"state": "released", "since": "0.2"},
+      "startopia": {"state": "released", "since": "0.1"},
+      "stta": {"state": "released", "since": "0.4"},
+      "anvil": {"state": "released"}
+     }
+    },
+    {
+     "name": "macOS download",
+     "cells": {
+      "evermore": {"state": "open"},
+      "freelancer": {"state": "open"},
+      "funkflitzer": {"state": "open"},
+      "futurecop": {"state": "open"},
+      "gruntz": {"state": "open"},
+      "nfsu": {"state": "open"},
+      "roborumble": {"state": "open"},
+      "sacredgold": {"state": "open"},
+      "silver": {"state": "open"},
+      "slavezero": {"state": "open"},
+      "startopia": {"state": "open"},
+      "stta": {"state": "open"},
+      "anvil": {"state": "none"}
+     }
+    },
+    {
+     "name": "Web browser, self hosted",
+     "cells": {
+      "evermore": {"state": "open"},
+      "freelancer": {"state": "planned"},
+      "funkflitzer": {"state": "open"},
+      "futurecop": {"state": "open"},
+      "gruntz": {"state": "open"},
+      "nfsu": {"state": "open"},
+      "roborumble": {"state": "open"},
+      "sacredgold": {"state": "open"},
+      "silver": {"state": "open"},
+      "slavezero": {"state": "open"},
+      "startopia": {"state": "open"},
+      "stta": {"state": "open"},
+      "anvil": {"state": "open"}
+     }
+    }
+   ]
+  },
+  {
+   "name": "Graphics",
+   "features": [
+    {
+     "name": "Direct3D 9",
+     "cells": {
+      "evermore": {"state": "released", "since": "0.7"},
+      "freelancer": {"state": "released", "since": "0.1"},
+      "funkflitzer": {"state": "released", "since": "0.1"},
+      "futurecop": {"state": "released", "since": "0.1"},
+      "gruntz": {"state": "open"},
+      "nfsu": {"state": "released", "since": "0.1"},
+      "roborumble": {"state": "source"},
+      "sacredgold": {"state": "released", "since": "0.15"},
+      "silver": {"state": "released", "since": "0.12"},
+      "slavezero": {"state": "released", "since": "0.1"},
+      "startopia": {"state": "released", "since": "0.1"},
+      "stta": {"state": "open"},
+      "anvil": {"state": "released", "since": "0.53"}
+     }
+    },
+    {
+     "name": "OpenGL",
+     "cells": {
+      "evermore": {"state": "none"},
+      "freelancer": {"state": "released", "since": "0.7"},
+      "funkflitzer": {"state": "none"},
+      "futurecop": {"state": "released", "since": "0.2"},
+      "gruntz": {"state": "none"},
+      "nfsu": {"state": "released", "since": "0.6"},
+      "roborumble": {"state": "source"},
+      "sacredgold": {"state": "source"},
+      "silver": {"state": "none"},
+      "slavezero": {"state": "planned"},
+      "startopia": {"state": "planned"},
+      "stta": {"state": "released", "since": "0.4"},
+      "anvil": {"state": "released", "since": "0.11"}
+     }
+    },
+    {
+     "name": "Metal",
+     "cells": {
+      "evermore": {"state": "none"},
+      "freelancer": {"state": "released", "since": "0.6"},
+      "funkflitzer": {"state": "none"},
+      "futurecop": {"state": "open"},
+      "gruntz": {"state": "none"},
+      "nfsu": {"state": "open"},
+      "roborumble": {"state": "open"},
+      "sacredgold": {"state": "released", "since": "0.19"},
+      "silver": {"state": "none"},
+      "slavezero": {"state": "open"},
+      "startopia": {"state": "open"},
+      "stta": {"state": "open"},
+      "anvil": {"state": "open"}
+     }
+    },
+    {
+     "name": "Widescreen",
+     "cells": {
+      "evermore": {"state": "released"},
+      "freelancer": {"state": "released"},
+      "funkflitzer": {"state": "open"},
+      "futurecop": {"state": "open"},
+      "gruntz": {"state": "released"},
+      "nfsu": {"state": "released"},
+      "roborumble": {"state": "source"},
+      "sacredgold": {"state": "released"},
+      "silver": {"state": "released", "since": "0.10"},
+      "slavezero": {"state": "released", "since": "0.2"},
+      "startopia": {"state": "released", "since": "0.1"},
+      "stta": {"state": "released", "since": "0.4"},
+      "anvil": {"state": "none"}
+     }
+    },
+    {
+     "name": "Mipmaps",
+     "cells": {
+      "evermore": {"state": "none"},
+      "freelancer": {"state": "partly"},
+      "funkflitzer": {"state": "none"},
+      "futurecop": {"state": "open"},
+      "gruntz": {"state": "none"},
+      "nfsu": {"state": "released", "since": "0.1"},
+      "roborumble": {"state": "source"},
+      "sacredgold": {"state": "released", "since": "0.15"},
+      "silver": {"state": "none"},
+      "slavezero": {"state": "released", "since": "0.1"},
+      "startopia": {"state": "released", "since": "0.1"},
+      "stta": {"state": "released"},
+      "anvil": {"state": "none"}
+     }
+    },
+    {
+     "name": "Anti-aliasing",
+     "cells": {
+      "evermore": {"state": "none"},
+      "freelancer": {"state": "open"},
+      "funkflitzer": {"state": "none"},
+      "futurecop": {"state": "open"},
+      "gruntz": {"state": "none"},
+      "nfsu": {"state": "released"},
+      "roborumble": {"state": "open"},
+      "sacredgold": {"state": "open"},
+      "silver": {"state": "none"},
+      "slavezero": {"state": "open"},
+      "startopia": {"state": "open"},
+      "stta": {"state": "open"},
+      "anvil": {"state": "none"}
+     }
+    },
+    {
+     "name": "Anisotropic filter",
+     "cells": {
+      "evermore": {"state": "none"},
+      "freelancer": {"state": "open"},
+      "funkflitzer": {"state": "none"},
+      "futurecop": {"state": "open"},
+      "gruntz": {"state": "none"},
+      "nfsu": {"state": "released", "since": "0.6"},
+      "roborumble": {"state": "open"},
+      "sacredgold": {"state": "open"},
+      "silver": {"state": "none"},
+      "slavezero": {"state": "open"},
+      "startopia": {"state": "open"},
+      "stta": {"state": "open"},
+      "anvil": {"state": "none"}
+     }
+    },
+    {
+     "name": "Bump mapping",
+     "cells": {
+      "evermore": {"state": "none"},
+      "freelancer": {"state": "open"},
+      "funkflitzer": {"state": "none"},
+      "futurecop": {"state": "open"},
+      "gruntz": {"state": "none"},
+      "nfsu": {"state": "open"},
+      "roborumble": {"state": "open"},
+      "sacredgold": {"state": "open"},
+      "silver": {"state": "none"},
+      "slavezero": {"state": "source"},
+      "startopia": {"state": "open"},
+      "stta": {"state": "open"},
+      "anvil": {"state": "none"}
+     }
+    },
+    {
+     "name": "Detail levels (LOD)",
+     "cells": {
+      "evermore": {"state": "none"},
+      "freelancer": {"state": "released", "since": "0.6"},
+      "funkflitzer": {"state": "none"},
+      "futurecop": {"state": "open"},
+      "gruntz": {"state": "none"},
+      "nfsu": {"state": "released"},
+      "roborumble": {"state": "open"},
+      "sacredgold": {"state": "open"},
+      "silver": {"state": "none"},
+      "slavezero": {"state": "open"},
+      "startopia": {"state": "open"},
+      "stta": {"state": "open"},
+      "anvil": {"state": "none"}
+     }
+    }
+   ]
+  },
+  {
+   "name": "Speed",
+   "features": [
+    {
+     "name": "Skips what is out of view",
+     "cells": {
+      "evermore": {"state": "none"},
+      "freelancer": {"state": "planned"},
+      "funkflitzer": {"state": "none"},
+      "futurecop": {"state": "released"},
+      "gruntz": {"state": "none"},
+      "nfsu": {"state": "released"},
+      "roborumble": {"state": "open"},
+      "sacredgold": {"state": "released"},
+      "silver": {"state": "none"},
+      "slavezero": {"state": "partly"},
+      "startopia": {"state": "planned"},
+      "stta": {"state": "released"},
+      "anvil": {"state": "planned"}
+     }
+    },
+    {
+     "name": "Fixed buffers on the card",
+     "cells": {
+      "evermore": {"state": "none"},
+      "freelancer": {"state": "planned"},
+      "funkflitzer": {"state": "none"},
+      "futurecop": {"state": "planned"},
+      "gruntz": {"state": "none"},
+      "nfsu": {"state": "released"},
+      "roborumble": {"state": "partly"},
+      "sacredgold": {"state": "open"},
+      "silver": {"state": "none"},
+      "slavezero": {"state": "open"},
+      "startopia": {"state": "open"},
+      "stta": {"state": "open"},
+      "anvil": {"state": "none"}
+     }
+    },
+    {
+     "name": "Frame rate display",
+     "cells": {
+      "evermore": {"state": "released", "since": "0.9"},
+      "freelancer": {"state": "released", "since": "0.7"},
+      "funkflitzer": {"state": "released", "since": "0.1"},
+      "futurecop": {"state": "released", "since": "0.5"},
+      "gruntz": {"state": "released", "since": "0.10"},
+      "nfsu": {"state": "released", "since": "0.7"},
+      "roborumble": {"state": "source"},
+      "sacredgold": {"state": "source"},
+      "silver": {"state": "released", "since": "0.16"},
+      "slavezero": {"state": "source"},
+      "startopia": {"state": "source"},
+      "stta": {"state": "source"},
+      "anvil": {"state": "released", "since": "0.12"}
+     }
+    }
+   ]
+  },
+  {
+   "name": "Comfort",
+   "features": [
+    {
+     "name": "Own launcher",
+     "cells": {
+      "evermore": {"state": "released"},
+      "freelancer": {"state": "released"},
+      "funkflitzer": {"state": "released"},
+      "futurecop": {"state": "released"},
+      "gruntz": {"state": "released"},
+      "nfsu": {"state": "released"},
+      "roborumble": {"state": "source"},
+      "sacredgold": {"state": "released"},
+      "silver": {"state": "released"},
+      "slavezero": {"state": "released"},
+      "startopia": {"state": "released"},
+      "stta": {"state": "released"},
+      "anvil": {"state": "released", "since": "0.6"}
+     }
+    },
+    {
+     "name": "Settings menu on F10",
+     "cells": {
+      "evermore": {"state": "released", "since": "0.7"},
+      "freelancer": {"state": "released", "since": "0.1"},
+      "funkflitzer": {"state": "released", "since": "0.1"},
+      "futurecop": {"state": "released", "since": "0.4"},
+      "gruntz": {"state": "released", "since": "0.6"},
+      "nfsu": {"state": "released", "since": "0.4"},
+      "roborumble": {"state": "source"},
+      "sacredgold": {"state": "released", "since": "0.19"},
+      "silver": {"state": "released", "since": "0.8"},
+      "slavezero": {"state": "released", "since": "0.3.1"},
+      "startopia": {"state": "released", "since": "0.3"},
+      "stta": {"state": "released", "since": "0.3.2"},
+      "anvil": {"state": "released", "since": "0.1"}
+     }
+    },
+    {
+     "name": "Gamepad",
+     "cells": {
+      "evermore": {"state": "planned"},
+      "freelancer": {"state": "open"},
+      "funkflitzer": {"state": "released", "since": "0.1"},
+      "futurecop": {"state": "released", "since": "0.2"},
+      "gruntz": {"state": "open"},
+      "nfsu": {"state": "released", "since": "0.1"},
+      "roborumble": {"state": "open"},
+      "sacredgold": {"state": "open"},
+      "silver": {"state": "open"},
+      "slavezero": {"state": "open"},
+      "startopia": {"state": "open"},
+      "stta": {"state": "open"},
+      "anvil": {"state": "released", "since": "0.33"}
+     }
+    },
+    {
+     "name": "Force feedback",
+     "cells": {
+      "evermore": {"state": "open"},
+      "freelancer": {"state": "open"},
+      "funkflitzer": {"state": "open"},
+      "futurecop": {"state": "open"},
+      "gruntz": {"state": "open"},
+      "nfsu": {"state": "released", "since": "0.6"},
+      "roborumble": {"state": "open"},
+      "sacredgold": {"state": "open"},
+      "silver": {"state": "open"},
+      "slavezero": {"state": "open"},
+      "startopia": {"state": "open"},
+      "stta": {"state": "open"},
+      "anvil": {"state": "open"}
+     }
+    },
+    {
+     "name": "Mods",
+     "cells": {
+      "evermore": {"state": "open"},
+      "freelancer": {"state": "open"},
+      "funkflitzer": {"state": "open"},
+      "futurecop": {"state": "open"},
+      "gruntz": {"state": "released", "since": "0.10"},
+      "nfsu": {"state": "open"},
+      "roborumble": {"state": "open"},
+      "sacredgold": {"state": "released", "since": "0.15"},
+      "silver": {"state": "released", "since": "0.8"},
+      "slavezero": {"state": "open"},
+      "startopia": {"state": "open"},
+      "stta": {"state": "released", "since": "0.4"},
+      "anvil": {"state": "released", "since": "0.1"}
+     }
+    }
+   ]
+  }
+ ]
+}
