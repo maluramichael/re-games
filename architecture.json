@@ -1,0 +1,14 @@
+{
+ "films": {
+  "freelancer": {"format": "WMV2, WMA 2", "windows": "Windows Media (wmvcore.dll)", "others": "FFmpeg libraries, in the Linux download, on macOS from Homebrew", "licence": "FFmpeg: LGPL 2.1+", "seen": ["FFmpeg libraries", "Windows Media"]},
+  "funkflitzer": {"format": "AVI, Cinepak", "windows": "own decoder", "others": "own decoder", "licence": "own code", "seen": ["AVI"]},
+  "futurecop": {"format": "MPEG-1", "windows": "DirectShow", "others": "program ffmpeg, the player installs it", "licence": "nothing included", "seen": ["DirectShow", "ffmpeg program"]},
+  "gruntz": {"format": "Smacker", "windows": "anvil", "others": "anvil", "licence": "own code", "seen": ["Smacker"]},
+  "nfsu": {"format": "EA MAD", "windows": "own decoder", "others": "own decoder", "licence": "own code, behaviour checked against FFmpeg", "seen": ["EA MAD"]},
+  "roborumble": {"format": "AVI, Indeo 5", "windows": "own decoder", "others": "own decoder", "licence": "own code written after the FFmpeg files, tables with their values (LGPL 2.1+)", "seen": ["AVI", "Indeo 5"]},
+  "sacredgold": {"format": "WMV3, WMA 2 and WMA Pro", "windows": "DirectShow", "others": "FFmpeg libraries of the system, without them no films", "licence": "FFmpeg: LGPL 2.1+, not included", "seen": ["DirectShow", "FFmpeg libraries"]},
+  "silver": {"format": "Smacker; Theora (GOG); Indeo 3.2 only after conversion to Motion JPEG", "windows": "anvil, libtheora, own JPEG decoder", "others": "anvil, libtheora, own JPEG decoder", "licence": "own code, libtheora: BSD", "seen": ["AVI", "Motion JPEG", "Smacker", "Theora"]},
+  "startopia": {"format": "Bink", "windows": "own decoder", "others": "own decoder", "licence": "own code, the format was learned from FFmpeg files (LGPL 2.1+)", "seen": ["Bink"]},
+  "stta": {"format": "AVI, Indeo 5", "windows": "sound only, no picture", "others": "sound only, no picture", "licence": "decoder removed, its tables came from FFmpeg (LGPL)", "seen": ["AVI"]}
+ }
+}

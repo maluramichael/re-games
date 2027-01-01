@@ -6,6 +6,8 @@ What works in which game, what comes next and what is planned. Click the picture
 
 Every engine is new C++ code and reads the files of your own copy. No game files are included.
 
+What every game is built on, and where they differ: [architecture of all games](ARCHITECTURE.md).
+
 ## The games
 
 <table>
@@ -15,7 +17,7 @@ Every engine is new C++ code and reads the files of your own copy. No game files
 <td align="center" width="33%"><a href="https://github.com/maluramichael/re-funkflitzer"><img src="art/funkflitzer.jpg" alt="Funk-Flitzer" width="100%"></a><br><b><a href="https://github.com/maluramichael/re-funkflitzer">Funk-Flitzer</a></b> (1999)<br><a href="https://github.com/maluramichael/re-funkflitzer/releases">Release 0.3.0</a></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="https://github.com/maluramichael/re-futurecop"><img src="art/futurecop.jpg" alt="Future Cop" width="100%"></a><br><b><a href="https://github.com/maluramichael/re-futurecop">Future Cop</a></b> (1998)<br><a href="https://github.com/maluramichael/re-futurecop/releases">Release 0.5.0</a></td>
+<td align="center" width="33%"><a href="https://github.com/maluramichael/re-futurecop"><img src="art/futurecop.jpg" alt="Future Cop" width="100%"></a><br><b><a href="https://github.com/maluramichael/re-futurecop">Future Cop</a></b> (1998)<br><a href="https://github.com/maluramichael/re-futurecop/releases">Release 0.6.0</a></td>
 <td align="center" width="33%"><a href="https://github.com/maluramichael/re-gruntz"><img src="art/gruntz.jpg" alt="Gruntz" width="100%"></a><br><b><a href="https://github.com/maluramichael/re-gruntz">Gruntz</a></b> (1999)<br><a href="https://github.com/maluramichael/re-gruntz/releases">Release 0.12.0</a></td>
 <td align="center" width="33%"><a href="https://github.com/maluramichael/re-nfsu"><img src="art/nfsu.jpg" alt="NFS Underground" width="100%"></a><br><b><a href="https://github.com/maluramichael/re-nfsu">NFS Underground</a></b> (2003)<br><a href="https://github.com/maluramichael/re-nfsu/releases">Release 0.8.0</a></td>
 </tr>
@@ -55,7 +57,7 @@ A number is the release that brought the feature. "next" is built and comes with
 | Windows XP and later | 0.7 | 0.1 | 0.1 | 0.1 | yes | 0.1 | 0.1 | yes | yes | 0.1 | 0.1 | 0.3 | yes |
 | Seen on a real XP PC | no | yes | no | no | yes | partly | no | no | no | no | no | no |  |
 | Linux, from source | 0.9 | 0.7 | 0.1 | 0.5 | 0.10 | 0.6 | 0.1 | next | 0.16 | next | next | 0.4 | yes |
-| Linux and Steam Deck download | 0.10 | 0.8 | 0.1 | next | 0.10 | 0.6 | 0.1 | no | 0.17 | no | no | next |  |
+| Linux and Steam Deck download | 0.10 | 0.8 | 0.1 | 0.6 | 0.10 | 0.6 | 0.1 | no | 0.17 | no | no | next |  |
 | macOS, from source | 0.8 | 0.6 | 0.1 | 0.2 | 0.7 | 0.5 | 0.1 | 0.19 | 0.8 | 0.2 | 0.1 | 0.4 | yes |
 | macOS download | no | no | no | no | no | no | no | no | no | no | no | no |  |
 | Web browser, self hosted | no | planned | no | no | no | no | no | no | no | no | no | no | no |
@@ -106,6 +108,8 @@ Update this page when a big feature is finished, newly planned or dropped, and w
 1. Change the cells of the game in `status.json`. At a release also set `release` of the game, turn its `source` cells that are in it into `released` with `since`, and set `updated`. "Features proven by tests" is the number in the README of the game.
 2. Run `uv run --no-project python -I render.py`. It draws `status.png` and writes this page, so do not edit those two by hand.
 3. Look at the picture, then commit and push.
+
+[ARCHITECTURE.md](ARCHITECTURE.md) keeps itself up to date: `.github/workflows/architecture.yml` runs `architecture.py` every six hours. Only the films are written by hand, in `architecture.json`. When the decoders in the code of a game change, the page says that its entry has to be looked at.
 
 | State | Meaning |
 |---|---|

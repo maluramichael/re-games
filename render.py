@@ -67,7 +67,7 @@ def readme(data):
     games = data["games"]
     out = ["# Classic games, rebuilt", "", "[![Roadmap: what works in which game](status.png)](status.png)", "",
            "What works in which game, what comes next and what is planned. Click the picture for the full size, or read it [as text](#the-same-as-text).", "",
-           "Every engine is new C++ code and reads the files of your own copy. No game files are included.", "", "## The games", "", "<table>"]
+           "Every engine is new C++ code and reads the files of your own copy. No game files are included.", "", "What every game is built on, and where they differ: [architecture of all games](ARCHITECTURE.md).", "", "## The games", "", "<table>"]
     shown = [g for g in games if (HERE / "art" / f"{g['id']}.jpg").exists()]
     for i in range(0, len(shown), 3):
         out.append("<tr>")
@@ -87,6 +87,7 @@ def readme(data):
             "1. Change the cells of the game in `status.json`. At a release also set `release` of the game, turn its `source` cells that are in it into `released` with `since`, and set `updated`. \"Features proven by tests\" is the number in the README of the game.",
             "2. Run `uv run --no-project python -I render.py`. It draws `status.png` and writes this page, so do not edit those two by hand.",
             "3. Look at the picture, then commit and push.", "",
+            "[ARCHITECTURE.md](ARCHITECTURE.md) keeps itself up to date: `.github/workflows/architecture.yml` runs `architecture.py` every six hours. Only the films are written by hand, in `architecture.json`. When the decoders in the code of a game change, the page says that its entry has to be looked at.", "",
             "| State | Meaning |", "|---|---|", "| `released` | in a release, `since` names the first version if known |", "| `source` | built, comes with the next release |",
             "| `partly` | works in part |", "| `planned` | on the list, there is a card for it |", "| `open` | not there, no plan yet |", "| `none` | does not apply |"]
     return "\n".join(out) + "\n"
@@ -134,4 +135,5 @@ def main():
     (HERE / "README.md").write_text(readme(data), "utf-8")
 
 
-main()
+if __name__ == "__main__":
+    main()

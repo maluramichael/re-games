@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "games": [
   {
    "id": "evermore",
@@ -23,7 +23,7 @@
    "id": "futurecop",
    "name": "Future Cop",
    "year": 1998,
-   "release": "0.5.0"
+   "release": "0.6.0"
   },
   {
    "id": "gruntz",
@@ -257,7 +257,7 @@
       "evermore": {"state": "released", "since": "0.10"},
       "freelancer": {"state": "released", "since": "0.8"},
       "funkflitzer": {"state": "released", "since": "0.1"},
-      "futurecop": {"state": "source"},
+      "futurecop": {"state": "released", "since": "0.6"},
       "gruntz": {"state": "released", "since": "0.10"},
       "nfsu": {"state": "released", "since": "0.6"},
       "roborumble": {"state": "released", "since": "0.1"},
