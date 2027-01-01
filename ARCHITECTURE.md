@@ -2,22 +2,21 @@
 
 [![Architecture of all games](architecture.png)](architecture.png)
 
-What every game is built on. Read from the code and the releases by `architecture.py`, several times a day. Newest anvil: 0.57.0. Do not edit this page by hand.
+What every game is built on. Read from the code and the releases by `architecture.py`, several times a day. Newest anvil: 0.60.0. Do not edit this page by hand.
 
 ## Look here
 
 | Game | What stands out |
 |---|---|
-| Freelancer | the release has anvil 0.43.0, the newest is 0.57.0<br>FFmpeg: LGPL 2.1+ |
-| Funk-Flitzer | own copy of stb_vorbis, anvil has it |
+| Freelancer | the release has anvil 0.43.0, the newest is 0.60.0<br>FFmpeg: LGPL 2.1+ |
 | Future Cop | films on macOS and Linux need a program that the player installs |
 | Gruntz | TimGM6mb sounds: GPL 2 |
-| NFS Underground | the release has anvil 0.14.0, the newest is 0.57.0 |
+| NFS Underground | the release has anvil 0.14.0, the newest is 0.60.0 |
 | Robo Rumble | own copy of stb_vorbis, anvil has it<br>films: own code written after the FFmpeg files, tables with their values (LGPL 2.1+) |
-| Sacred Gold | the release has anvil 0.8.10, the newest is 0.57.0<br>no download for Windows zip<br>no download for Linux x86_64<br>own copy of dr_mp3, anvil has it<br>own copy of stb_truetype, anvil has it |
-| Slave Zero | the code has anvil 0.14.0, the newest is 0.57.0<br>the release has anvil 0.9.3, the newest is 0.57.0<br>no download for Linux x86_64 |
-| StarTopia | the code has anvil 0.14.0, the newest is 0.57.0<br>the release has anvil 0.9.3, the newest is 0.57.0<br>no download for Linux x86_64<br>films: own code, the format was learned from FFmpeg files (LGPL 2.1+) |
-| Starship Troopers | the release has anvil 0.8.14, the newest is 0.57.0<br>no download for Windows zip<br>no download for Linux x86_64<br>films have no picture |
+| Sacred Gold | the release has anvil 0.8.10, the newest is 0.60.0<br>no download for Windows zip<br>no download for Linux x86_64<br>own copy of dr_mp3, anvil has it<br>own copy of stb_truetype, anvil has it |
+| Slave Zero | the code has anvil 0.14.0, the newest is 0.60.0<br>the release has anvil 0.9.3, the newest is 0.60.0<br>no download for Linux x86_64 |
+| StarTopia | the code has anvil 0.14.0, the newest is 0.60.0<br>the release has anvil 0.9.3, the newest is 0.60.0<br>no download for Linux x86_64<br>films: own code, the format was learned from FFmpeg files (LGPL 2.1+) |
+| Starship Troopers | no download for Windows zip<br>films have no picture |
 
 No game has a download for Linux arm64 and macOS.
 
@@ -90,9 +89,9 @@ Every Windows program is 32 bit and made for Windows XP SP3 and later.
 
 | Game | Release | anvil in the code | anvil in the release | Compiler | C++ | SDL2 in the Linux download | Windows setup | Windows zip | Linux x86_64 | Linux arm64 | macOS |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Secret of Evermore | 0.11.0 | 0.55.1 | 0.55.1 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
-| Freelancer | 0.9.0 | 0.56.0 | 0.43.0 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
-| Funk-Flitzer | 0.3.0 | 0.55.1 | 0.55.1 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
+| Secret of Evermore | 0.11.0 | 0.59.0 | 0.55.1 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
+| Freelancer | 0.9.0 | 0.60.0 | 0.43.0 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
+| Funk-Flitzer | 0.3.0 | 0.59.0 | 0.55.1 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
 | Future Cop | 0.6.0 | 0.56.0 | 0.56.0 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
 | Gruntz | 0.12.0 | 0.55.1 | 0.55.1 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
 | NFS Underground | 0.8.0 | 0.56.0 | 0.14.0 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
@@ -101,4 +100,4 @@ Every Windows program is 32 bit and made for Windows XP SP3 and later.
 | Silver | 0.18.0 | 0.55.1 | 0.55.1 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
 | Slave Zero | 0.3.2 | 0.14.0 | 0.9.3 | v141_xp | 17 |  | yes | yes | **no** | **no** | **no** |
 | StarTopia | 0.3.0 | 0.14.0 | 0.9.3 | v141_xp | 17 |  | yes | yes | **no** | **no** | **no** |
-| Starship Troopers | 0.4.1 | 0.56.0 | 0.8.14 | v143 with XP thunks | 20 |  | yes | **no** | **no** | **no** | **no** |
+| Starship Troopers | 0.5.0 | 0.56.0 | 0.56.0 | v143 with XP thunks | 20 | 2.32.10 | yes | **no** | yes | **no** | **no** |
