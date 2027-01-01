@@ -1,10 +1,12 @@
-# Classic games, rebuilt
+# Unofficial fan engines for classic games
+
+Fan-made, open-source engines for old games, built by fans of these games, with no connection to the original developers or publishers.
 
 [![Roadmap: what works in which game](status.png)](status.png)
 
 What works in which game, what comes next and what is planned. Click the picture for the full size, or read it [as text](#the-same-as-text).
 
-Every engine is new C++ code and reads the files of your own copy. No game files are included.
+Every engine is new C++ code and reads the files of your own copy. No game files are included. These are unofficial fan projects, not affiliated with or endorsed by the original developers or publishers. All game names and trademarks belong to their owners.
 
 What every game is built on, and where they differ: [architecture of all games](ARCHITECTURE.md).
 
