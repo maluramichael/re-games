@@ -27,7 +27,7 @@ FILMS = [("DirectShow", None, r"CLSID_FilterGraph"), ("Windows Media", None, r"w
 LIBRARIES = [("stb_vorbis", "stb_vorbis", "vorbis", "public domain or MIT"), ("dr_mp3", "dr_libs", "mp3", "public domain or MIT-0"), ("Lua", "lua", "lua", "MIT"),
              ("stb_truetype", "stb", None, "public domain"), ("libtheora", "theora", None, "BSD"), ("libogg", "ogg", None, "BSD"), ("zlib", "zlib", None, "zlib"),
              ("TimGM6mb sounds", "timgm6mb", None, "GPL 2"), ("S-DSP after ares", "snes_dsp", None, "ISC"), ("LakeSnes", "lakesnes", None, "MIT")]
-IN_ANVIL = {"stb_truetype", "dr_mp3", "stb_vorbis", "Lua"}
+IN_ANVIL = {"stb_truetype": "stb_truetype.h", "dr_mp3": "dr_mp3.h", "stb_vorbis": "stb_vorbis.c", "Lua": "lua.h"}  # the file that tells, in any folder of third_party
 
 
 def gh(*args):
@@ -103,21 +103,29 @@ def sound(code):
     return out + (", MIDI" if out and code.has(r"\bmidiOutOpen\(") else "")
 
 
+def third_party_file(code, name):
+    return next((t for p, t in code.files.items() if name and p.startswith("third_party/") and p.endswith("/" + name)), "")
+
+
+def has_file(code, name):
+    return bool(third_party_file(code, name))
+
+
 def libraries(code, anvil):
     """Third-party code as (name, version, licence, own copy) and the names nobody wrote down here."""
     folders = {p.split("/")[1] for p in code.files if p.startswith("third_party/") and p.count("/") > 1}
     fetched = {n.lower() for n in re.findall(r"FetchContent_Declare\(\s*(\w+)", code.cmake)} - {"anvil"}
     out = []
     for name, key, target, licence in LIBRARIES:
-        own = key in folders or key in fetched
+        own = has_file(code, IN_ANVIL[name]) if name in IN_ANVIL else key in folders or key in fetched
         linked = target and re.search(rf"anvil::{target}\b", code.cmake)
         if not own and not linked:
             continue
-        source = code.files if own else anvil.files
+        source = third_party_file(code if own else anvil, IN_ANVIL.get(name, ""))
         notes = code.notes if own else anvil.notes
-        version = {"dr_mp3": lambda: ".".join(re.findall(r"#define DRMP3_VERSION_(?:MAJOR|MINOR|REVISION)\s+(\d+)", source.get("third_party/dr_libs/dr_mp3.h", ""))),
-                   "stb_vorbis": lambda: first(r"v(\d+\.\d+)", source.get("third_party/stb_vorbis/stb_vorbis.c", "")[:400]),
-                   "stb_truetype": lambda: first(r"v(\d+\.\d+)", source.get("third_party/stb/stb_truetype.h", "")[:400])}.get(name, lambda: first(rf"{re.escape(name)} (\d+(?:\.\d+)+)", notes))()
+        version = {"dr_mp3": lambda: ".".join(re.findall(r"#define DRMP3_VERSION_(?:MAJOR|MINOR|REVISION)\s+(\d+)", source)),
+                   "stb_vorbis": lambda: first(r"v(\d+\.\d+)", source[:400]),
+                   "stb_truetype": lambda: first(r"v(\d+\.\d+)", source[:400])}.get(name, lambda: first(rf"{re.escape(name)} (\d+(?:\.\d+)+)", notes))()
         out.append((name, version or "", licence, own and name in IN_ANVIL))
     if "TinySoundFont" in code.cmake:
         out.append(("TinySoundFont", "", "MIT", False))
@@ -151,7 +159,7 @@ def read_game(game, anvil, newest, gl_of_anvil, films):
         if row[key] and minor(newest) - minor(row[key]) >= OLD:
             hints.append((key, f"{where} has anvil {row[key]}, the newest is {newest}"))
     hints += [("downloads", f"no download for {n}") for n in ("Windows setup", "Windows zip", "Linux x86_64") if not row["downloads"][n]]
-    hints += [("libs", f"own copy of {n}, anvil has it") for n, _, _, double in libs if double and has_anvil(anvil, n)]
+    hints += [("libs", f"own copy of {n}, anvil has it") for n, _, _, double in libs if double and has_file(anvil, IN_ANVIL[n])]
     hints += [("libs", f"{n}: {licence}") for n, _, licence, _ in libs if "GPL" in licence]
     hints += [("libs", f"{n}: not in the list of architecture.py, licence unknown") for n in unknown]
     if decoders != (film["seen"] if film else []):
@@ -165,10 +173,6 @@ def read_game(game, anvil, newest, gl_of_anvil, films):
     hints += [(k, f"{k}: not recognised, architecture.py has to learn it") for k in ("anvil", "windows", "sound", "toolset", "cxx") if not row[k]]
     row["hints"] = hints
     return row
-
-
-def has_anvil(anvil, name):
-    return any(f"/{f}" in "/" + p for p in anvil.files for f in {"stb_truetype": ["stb_truetype.h"], "dr_mp3": ["dr_mp3.h"], "stb_vorbis": ["stb_vorbis.c"], "Lua": ["lua.h"]}[name])
 
 
 def film_lines(film):
