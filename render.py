@@ -54,7 +54,7 @@ def page(data):
     legend = "".join(f'<span><b class="{s}">{t}</b>{d}</span>' for s, t, d in LEGEND)
     total = "".join(f"<div><b>{count(s)}</b>{t}</div>" for s, t in (("released", "released"), ("source", "next release"), ("planned", "planned")))
     return (f'<!doctype html><meta charset="utf-8"><style>{CSS}</style><body><header><div><h1>What works in which game</h1>'
-            f'<p>{len(games) - 1} classic games, rebuilt as open source engines, and the code they share. As of {data["updated"]}</p></div><div class="sum">{total}</div></header>'
+            f'<p>{len(games) - 1} unofficial fan-made engines for classic games, open source, and the code they share. As of {data["updated"]}</p></div><div class="sum">{total}</div></header>'
             f'<table><tr><th class="f">Feature</th>{head}</tr>{body}</table><div class="legend">{legend}</div>')
 
 
@@ -65,9 +65,12 @@ def link(game):
 
 def readme(data):
     games = data["games"]
-    out = ["# Classic games, rebuilt", "", "[![Roadmap: what works in which game](status.png)](status.png)", "",
+    out = ["# Unofficial fan engines for classic games", "",
+           "Fan-made, open-source engines for old games, built by fans of these games, with no connection to the original developers or publishers.", "",
+           "[![Roadmap: what works in which game](status.png)](status.png)", "",
            "What works in which game, what comes next and what is planned. Click the picture for the full size, or read it [as text](#the-same-as-text).", "",
-           "Every engine is new C++ code and reads the files of your own copy. No game files are included.", "", "What every game is built on, and where they differ: [architecture of all games](ARCHITECTURE.md).", "", "## The games", "", "<table>"]
+           "Every engine is new C++ code and reads the files of your own copy. No game files are included. These are unofficial fan projects, not affiliated with or endorsed by the original developers or publishers. All game names and trademarks belong to their owners.", "",
+           "What every game is built on, and where they differ: [architecture of all games](ARCHITECTURE.md).", "", "## The games", "", "<table>"]
     shown = [g for g in games if (HERE / "art" / f"{g['id']}.jpg").exists()]
     for i in range(0, len(shown), 3):
         out.append("<tr>")
