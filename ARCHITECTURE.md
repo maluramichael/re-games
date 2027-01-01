@@ -2,21 +2,22 @@
 
 [![Architecture of all games](architecture.png)](architecture.png)
 
-What every game is built on. Read from the code and the releases by `architecture.py`, several times a day. Newest anvil: 0.56.0. Do not edit this page by hand.
+What every game is built on. Read from the code and the releases by `architecture.py`, several times a day. Newest anvil: 0.57.0. Do not edit this page by hand.
 
 ## Look here
 
 | Game | What stands out |
 |---|---|
-| Freelancer | the release has anvil 0.43.0, the newest is 0.56.0<br>FFmpeg: LGPL 2.1+ |
+| Freelancer | the release has anvil 0.43.0, the newest is 0.57.0<br>FFmpeg: LGPL 2.1+ |
+| Funk-Flitzer | own copy of stb_vorbis, anvil has it |
 | Future Cop | films on macOS and Linux need a program that the player installs |
 | Gruntz | TimGM6mb sounds: GPL 2 |
-| NFS Underground | the release has anvil 0.14.0, the newest is 0.56.0 |
-| Robo Rumble | films: own code written after the FFmpeg files, tables with their values (LGPL 2.1+) |
-| Sacred Gold | the release has anvil 0.8.10, the newest is 0.56.0<br>no download for Windows zip<br>no download for Linux x86_64<br>own copy of dr_mp3, anvil has it<br>own copy of stb_truetype, anvil has it |
-| Slave Zero | the code has anvil 0.14.0, the newest is 0.56.0<br>the release has anvil 0.9.3, the newest is 0.56.0<br>no download for Linux x86_64 |
-| StarTopia | the code has anvil 0.14.0, the newest is 0.56.0<br>the release has anvil 0.9.3, the newest is 0.56.0<br>no download for Linux x86_64<br>films: own code, the format was learned from FFmpeg files (LGPL 2.1+) |
-| Starship Troopers | the release has anvil 0.8.14, the newest is 0.56.0<br>no download for Windows zip<br>no download for Linux x86_64<br>films have no picture |
+| NFS Underground | the release has anvil 0.14.0, the newest is 0.57.0 |
+| Robo Rumble | own copy of stb_vorbis, anvil has it<br>films: own code written after the FFmpeg files, tables with their values (LGPL 2.1+) |
+| Sacred Gold | the release has anvil 0.8.10, the newest is 0.57.0<br>no download for Windows zip<br>no download for Linux x86_64<br>own copy of dr_mp3, anvil has it<br>own copy of stb_truetype, anvil has it |
+| Slave Zero | the code has anvil 0.14.0, the newest is 0.57.0<br>the release has anvil 0.9.3, the newest is 0.57.0<br>no download for Linux x86_64 |
+| StarTopia | the code has anvil 0.14.0, the newest is 0.57.0<br>the release has anvil 0.9.3, the newest is 0.57.0<br>no download for Linux x86_64<br>films: own code, the format was learned from FFmpeg files (LGPL 2.1+) |
+| Starship Troopers | the release has anvil 0.8.14, the newest is 0.57.0<br>no download for Windows zip<br>no download for Linux x86_64<br>films have no picture |
 
 No game has a download for Linux arm64 and macOS.
 
@@ -26,7 +27,7 @@ Own code where [anvil](https://github.com/maluramichael/anvil) has a part:
 |---|---|
 | Window on Windows | Freelancer, Future Cop, NFS Underground, Sacred Gold, Slave Zero, StarTopia, Starship Troopers |
 | Sound output on Windows | Freelancer, Future Cop, NFS Underground, Sacred Gold, Slave Zero, StarTopia, Starship Troopers |
-| Mixer | Secret of Evermore, Freelancer, Funk-Flitzer, Future Cop, NFS Underground, Robo Rumble, Sacred Gold, Slave Zero, StarTopia, Starship Troopers |
+| Mixer | Freelancer, Funk-Flitzer, Future Cop, NFS Underground, Robo Rumble, Sacred Gold, Slave Zero, StarTopia, Starship Troopers |
 
 ## Graphics and sound
 
@@ -34,7 +35,7 @@ On Windows the first one is the default. macOS and Linux have their window, keys
 
 | Game | Window on Windows | Windows | macOS | Linux | Sound on Windows | Mixer |
 |---|---|---|---|---|---|---|
-| Secret of Evermore | anvil | Direct3D 9, GDI | Software, shown by SDL | Software, shown by SDL | DirectSound, anvil | own |
+| Secret of Evermore | anvil | Direct3D 9, GDI | Software, shown by SDL | Software, shown by SDL | DirectSound, anvil | sound chip |
 | Freelancer | own | Direct3D 9, GDI | Metal | OpenGL 3.3 | waveOut, own | own |
 | Funk-Flitzer | anvil | Direct3D 9, GDI | Software, shown by SDL | Software, shown by SDL | DirectSound, anvil | own |
 | Future Cop | own | Direct3D 9 | OpenGL 4.1 | OpenGL 4.1 | waveOut, own | own |

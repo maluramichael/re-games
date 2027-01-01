@@ -151,7 +151,7 @@ def read_game(game, anvil, newest, gl_of_anvil, films):
     names = [a["name"] for a in release["assets"]]
     row = {"id": game["id"], "name": game["name"], "release": tag.lstrip("v"), "anvil": anvil_tag(code.cmake) or "", "anvil_release": held,
            "window": "anvil" if code.has(r're/(win32/)?window\.h') else "own", "windows": windows, "mac": mac, "linux": linux, "sound": sound(code),
-           "mixer": "anvil" if code.has(r"re/mixer\.h") else "own", "film": film, "libs": libs, "sdl": first(r"SDL2_VERSION=([\d.]+)", code.docker, ""),
+           "mixer": "anvil" if code.has(r"re/mixer\.h") else "sound chip" if "engine/audio/apu.cpp" in code.files else "own", "film": film, "libs": libs, "sdl": first(r"SDL2_VERSION=([\d.]+)", code.docker, ""),
            "toolset": "v141_xp" if re.search(r'TOOLSET\}? STREQUAL "v141_xp"', code.cmake) else "v143 with XP thunks" if "xp_thunks" in code.cmake else "",
            "cxx": first(r"CMAKE_CXX_STANDARD (\d+)", code.cmake, ""), "downloads": {n: any(re.search(p, a, re.I) for a in names) for n, p in DOWNLOADS}}
     hints = []
