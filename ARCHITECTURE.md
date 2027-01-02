@@ -2,20 +2,20 @@
 
 [![Architecture of all games](architecture.png)](architecture.png)
 
-What every game is built on. Read from the code and the releases by `architecture.py`, several times a day. Newest anvil: 0.60.0. Do not edit this page by hand.
+What every game is built on. Read from the code and the releases by `architecture.py`, several times a day. Newest anvil: 0.60.1. Do not edit this page by hand.
 
 ## Look here
 
 | Game | What stands out |
 |---|---|
-| Freelancer | the release has anvil 0.43.0, the newest is 0.60.0<br>FFmpeg: LGPL 2.1+ |
+| Freelancer | the release has anvil 0.43.0, the newest is 0.60.1<br>FFmpeg: LGPL 2.1+ |
 | Future Cop | films on macOS and Linux need a program that the player installs |
 | Gruntz | TimGM6mb sounds: GPL 2 |
-| NFS Underground | the release has anvil 0.14.0, the newest is 0.60.0 |
+| NFS Underground | the release has anvil 0.14.0, the newest is 0.60.1 |
 | Robo Rumble | own copy of stb_vorbis, anvil has it<br>films: own code written after the FFmpeg files, tables with their values (LGPL 2.1+) |
-| Sacred Gold | the release has anvil 0.8.10, the newest is 0.60.0<br>no download for Windows zip<br>no download for Linux x86_64<br>own copy of dr_mp3, anvil has it<br>own copy of stb_truetype, anvil has it |
-| Slave Zero | the release has anvil 0.9.3, the newest is 0.60.0<br>no download for Linux x86_64 |
-| StarTopia | the code has anvil 0.14.0, the newest is 0.60.0<br>the release has anvil 0.9.3, the newest is 0.60.0<br>no download for Linux x86_64<br>films: own code, the format was learned from FFmpeg files (LGPL 2.1+) |
+| Sacred Gold | the release has anvil 0.8.10, the newest is 0.60.1<br>no download for Windows zip<br>no download for Linux x86_64<br>own copy of dr_mp3, anvil has it<br>own copy of stb_truetype, anvil has it |
+| Slave Zero | the release has anvil 0.9.3, the newest is 0.60.1<br>no download for Linux x86_64 |
+| StarTopia | the code has anvil 0.14.0, the newest is 0.60.1<br>the release has anvil 0.9.3, the newest is 0.60.1<br>no download for Linux x86_64<br>films: own code, the format was learned from FFmpeg files (LGPL 2.1+) |
 | Starship Troopers | no download for Windows zip<br>films have no picture |
 
 No game has a download for Linux arm64 and macOS.
@@ -45,7 +45,7 @@ On Windows the first one is the default. macOS and Linux have their window, keys
 | Silver | anvil | GDI, Direct3D 9 | Software, shown by SDL | Software, shown by SDL | DirectSound, anvil | anvil |
 | Slave Zero | own | Direct3D 9, GDI | Software, shown by SDL | Software, shown by SDL | waveOut, own | own |
 | StarTopia | own | Direct3D 9, GDI | Software, shown by SDL | Software, shown by SDL | waveOut, own | own |
-| Starship Troopers | own | OpenGL 2.1 | OpenGL 2.1 | OpenGL 2.1 | DirectSound, anvil | own |
+| Starship Troopers | own | OpenGL | Software, shown by SDL | Software, shown by SDL | DirectSound, anvil | own |
 
 ## Films
 
@@ -89,13 +89,13 @@ Every Windows program is 32 bit and made for Windows XP SP3 and later.
 
 | Game | Release | anvil in the code | anvil in the release | Compiler | C++ | SDL2 in the Linux download | Windows setup | Windows zip | Linux x86_64 | Linux arm64 | macOS |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Secret of Evermore | 0.11.0 | 0.59.0 | 0.55.1 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
+| Secret of Evermore | 0.11.0 | 0.60.0 | 0.55.1 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
 | Freelancer | 0.9.0 | 0.60.0 | 0.43.0 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
 | Funk-Flitzer | 0.3.0 | 0.59.0 | 0.55.1 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
 | Future Cop | 0.6.0 | 0.56.0 | 0.56.0 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
 | Gruntz | 0.12.0 | 0.55.1 | 0.55.1 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
 | NFS Underground | 0.8.0 | 0.56.0 | 0.14.0 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
-| Robo Rumble | 0.1.0 | 0.55.1 | 0.55.1 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
+| Robo Rumble | 0.2.0 | 0.55.1 | 0.55.1 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
 | Sacred Gold | 0.19.0 | 0.55.1 | 0.8.10 | v141_xp | 17 |  | yes | **no** | **no** | **no** | **no** |
 | Silver | 0.18.0 | 0.55.1 | 0.55.1 | v141_xp | 17 | 2.32.10 | yes | yes | yes | **no** | **no** |
 | Slave Zero | 0.3.2 | 0.59.0 | 0.9.3 | v141_xp | 17 |  | yes | yes | **no** | **no** | **no** |
